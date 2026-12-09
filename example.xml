@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfAnimal xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Animal xsi:type="Dog">
+    <Id>M100</Id>
+    <Name>Danna</Name>
+    <Age>4</Age>
+    <Gender>Female</Gender>
+    <Weight>5</Weight>
+    <ImagePath>dalmatian.jpg</ImagePath>
+    <SleepTime>8</SleepTime>
+    <NumOfTeeth>30</NumOfTeeth>
+    <TailLength>15</TailLength>
+    <Breed>Dalmatian</Breed>
+  </Animal>
+  <Animal xsi:type="Lizard">
+    <Id>R101</Id>
+    <Name>Carlos</Name>
+    <Age>7</Age>
+    <Gender>Male</Gender>
+    <Weight>10</Weight>
+    <ImagePath>lizard.jpg</ImagePath>
+    <SleepTime>14</SleepTime>
+    <BodyLength>40</BodyLength>
+    <LivesInWater>false</LivesInWater>
+    <CanRegrowTail>false</CanRegrowTail>
+  </Animal>
+  <Animal xsi:type="Cow">
+    <Id>M102</Id>
+    <Name>Lulu</Name>
+    <Age>10</Age>
+    <Gender>Female</Gender>
+    <Weight>100</Weight>
+    <ImagePath>cow.jpg</ImagePath>
+    <SleepTime>8</SleepTime>
+    <NumOfTeeth>20</NumOfTeeth>
+    <TailLength>35</TailLength>
+    <MilkProduction>5</MilkProduction>
+  </Animal>
+</ArrayOfAnimal>

@@ -1,0 +1,44 @@
+{
+  "$type": "System.Collections.Generic.List`1[[EAMS.Animal, EAMS]], mscorlib",
+  "$values": [
+    {
+      "$type": "EAMS.Mammals.Species.Dog, EAMS",
+      "Breed": "Dalmatian",
+      "NumOfTeeth": 30,
+      "TailLength": 15.0,
+      "Id": "M100",
+      "Name": "Danna",
+      "Age": 4,
+      "Gender": 1,
+      "Weight": 5.0,
+      "ImagePath": "dalmatian.jpg",
+      "SleepTime": 8
+    },
+    {
+      "$type": "EAMS.Reptiles.Species.Lizard, EAMS",
+      "CanRegrowTail": false,
+      "BodyLength": 40.0,
+      "LivesInWater": false,
+      "Id": "R101",
+      "Name": "Carlos",
+      "Age": 7,
+      "Gender": 0,
+      "Weight": 10.0,
+      "ImagePath": "lizard.jpg",
+      "SleepTime": 14
+    },
+    {
+      "$type": "EAMS.Mammals.Species.Cow, EAMS",
+      "MilkProduction": 5.0,
+      "NumOfTeeth": 20,
+      "TailLength": 35.0,
+      "Id": "M102",
+      "Name": "Lulu",
+      "Age": 10,
+      "Gender": 1,
+      "Weight": 100.0,
+      "ImagePath": "cow.jpg",
+      "SleepTime": 8
+    }
+  ]
+}

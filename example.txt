@@ -1,0 +1,3 @@
+Dog,M100,Danna,4,5,Female,dalmatian.jpg,30,15,Dalmatian
+Lizard,R101,Carlos,7,10,Male,lizard.jpg,40,False,False
+Cow,M102,Lulu,10,100,Female,cow.jpg,20,35,5
