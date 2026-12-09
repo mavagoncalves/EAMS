@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/logo.svg" width="112" alt="EcoPark field badge"></p>
+<p align="center"><img src="docs/logo.svg" width="112" alt="Paw print with a heart"></p>
 <h1 align="center">EcoPark Animal Management System</h1>
 <p align="center"><img alt="C#" src="docs/tech-1.svg"> <img alt="Windows Forms" src="docs/tech-2.svg"> <img alt=".NET Framework 4.8" src="docs/tech-3.svg"></p>
 
